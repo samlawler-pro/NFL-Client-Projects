@@ -1,0 +1,1 @@
+Hello! This was a collection of projects I have worked on for an NFL agent for his clients' contract evaluations, preformance analyses, and draft predictions. Many of these areas have been an evolution of what I have been learning at the time, so I am excited to share with you!
